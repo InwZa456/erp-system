@@ -1,0 +1,32 @@
+/* erp.css — สไตล์กลางของหน้าเอกสาร ERP (ใช้ร่วมกับ AdminLTE) */
+
+/* แถบบนของเอกสาร: ปุ่มซ้าย / สถานะขวา — ตำแหน่งเดียวกันทุกหน้า */
+.doc-toolbar { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; min-height:68px; }
+.doc-actions { display:flex; align-items:center; flex-wrap:wrap; gap:8px; min-height:38px; }
+.doc-actions form { margin:0; display:inline-block; }
+.doc-status  { margin-left:auto; }
+
+/* แถบสถานะแบบลูกศร */
+.erp-steps { display:flex; list-style:none; margin:0; padding:0; }
+.erp-steps li {
+  position:relative; margin-left:-8px; padding:7px 20px 7px 28px;
+  background:#e9ecef; color:#6c757d; font-size:.85rem; white-space:nowrap;
+  clip-path:polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%, 12px 50%);
+}
+.erp-steps li:first-child { margin-left:0; padding-left:16px;
+  clip-path:polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%); }
+.erp-steps li.done   { background:#c8e6d0; color:#1e6b34; }
+.erp-steps li.active { background:#007bff; color:#fff; font-weight:600; }
+.erp-steps li.active.danger { background:#dc3545; }
+
+/* เนื้อหาเอกสาร */
+.doc-title { font-weight:700; margin-bottom:.25rem; }
+.doc-info dt { font-weight:600; color:#6c757d; }
+.doc-info dd { margin-bottom:.4rem; }
+.doc-totals { max-width:380px; margin-left:auto; }
+.doc-totals td, .doc-totals th { border-top:0; }
+.doc-totals tr.grand th { border-top:2px solid #343a40; font-size:1.1rem; }
+.stock-ok   { color:#28a745; font-weight:600; }
+.stock-short{ color:#dc3545; font-weight:600; }
+.erp-table th { white-space:nowrap; }
+.num { text-align:right; white-space:nowrap; }
